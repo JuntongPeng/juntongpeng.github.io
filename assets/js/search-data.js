@@ -49,6 +49,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-was-selected-as-a-neurips-2026-top-reviewer",
           title: 'I was selected as a NeurIPS 2026 Top Reviewer. 🎉',
           description: "",
+          section: "News",},{id: "news-i-passed-my-preliminary-exam-and-am-now-a-ph-d-candidate-in-purdue-ece",
+          title: 'I passed my preliminary exam and am now a Ph.D. candidate in Purdue...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
