@@ -11,4 +11,4 @@ nav_order: 4
 cv_pdf: /assets/pdf/CV_Juntong.pdf
 ---
 
-{% include cv_content.liquid %}
+{% include cv_pdf.liquid %}
