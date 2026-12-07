@@ -7,7 +7,7 @@ editorial: true
 chinese_name: 彭钧桐
 nav: false
 sitemap: false
-subtitle: Ph.D. Student, Purdue ECE
+subtitle: Ph.D. Candidate, Purdue ECE
 
 profile:
   align: right
